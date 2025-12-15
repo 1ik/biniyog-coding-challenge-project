@@ -1,4 +1,6 @@
-import { Box, Heading, Text, Flex } from '@/components/ui'
+'use client'
+
+import { Box, Heading, Text, Flex } from '@radix-ui/themes'
 
 export default function AboutPage() {
   return (

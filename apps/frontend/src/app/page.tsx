@@ -1,6 +1,6 @@
 'use client'
 
-import { Box, Heading, Text, Flex, Button } from '@/components/ui'
+import { Box, Heading, Text, Flex, Button } from '@radix-ui/themes'
 import { useDseShares } from '@/services/dse.service'
 import { DseSharesTable } from '@/components/dse-shares-table'
 

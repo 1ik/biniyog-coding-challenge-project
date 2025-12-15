@@ -1,7 +1,7 @@
 'use client'
 
 import { DseShare } from '@/services/dse.service'
-import { Box, Flex, Text, Heading } from '@/components/ui'
+import { Box, Text } from '@radix-ui/themes'
 
 interface DseSharesTableProps {
   shares: DseShare[]

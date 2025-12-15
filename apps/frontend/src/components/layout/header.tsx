@@ -2,13 +2,13 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { Box, Flex, Button, Heading } from '@/components/ui'
+import { Flex, Button, Heading } from '@radix-ui/themes'
 
 export function Header() {
   const pathname = usePathname()
 
   return (
-    <Box as="header" className="border-b border-gray-200 bg-white">
+    <header className="border-b border-gray-200 bg-white">
       <Flex
         className="container mx-auto px-4 py-4"
         justify="between"
@@ -38,7 +38,7 @@ export function Header() {
           </Link>
         </Flex>
       </Flex>
-    </Box>
+    </header>
   )
 }
 
