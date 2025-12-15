@@ -24,11 +24,32 @@ const Flex = React.forwardRef<HTMLDivElement, FlexProps>(
     },
     ref
   ) => {
+    const alignItemsMap: Record<NonNullable<FlexProps['align']>, React.CSSProperties['alignItems']> =
+      {
+        start: 'flex-start',
+        end: 'flex-end',
+        center: 'center',
+        stretch: 'stretch',
+        baseline: 'baseline',
+      }
+
+    const justifyContentMap: Record<
+      NonNullable<FlexProps['justify']>,
+      React.CSSProperties['justifyContent']
+    > = {
+      start: 'flex-start',
+      end: 'flex-end',
+      center: 'center',
+      between: 'space-between',
+      around: 'space-around',
+      evenly: 'space-evenly',
+    }
+
     const flexStyle: React.CSSProperties = {
       display: 'flex',
       flexDirection: direction,
-      alignItems: align,
-      justifyContent: justify,
+      alignItems: align ? alignItemsMap[align] : undefined,
+      justifyContent: justify ? justifyContentMap[justify] : undefined,
       gap: typeof gap === 'number' ? `${gap * 0.25}rem` : gap,
       flexWrap: wrap,
       ...style,
