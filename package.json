@@ -1,0 +1,24 @@
+{
+  "name": "biniyog-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Biniyog coding challenge monorepo with Next.js frontend and NestJS backend",
+  "scripts": {
+    "dev": "pnpm --filter frontend dev & pnpm --filter backend start:dev",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev:backend": "pnpm --filter backend start:dev",
+    "build": "pnpm --filter frontend build && pnpm --filter backend build",
+    "build:frontend": "pnpm --filter frontend build",
+    "build:backend": "pnpm --filter backend build",
+    "lint": "pnpm --filter frontend lint && pnpm --filter backend lint",
+    "type-check": "pnpm --filter frontend type-check && pnpm --filter backend type-check"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
+

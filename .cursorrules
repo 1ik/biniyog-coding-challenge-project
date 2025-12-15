@@ -1,0 +1,61 @@
+# Architecture Guidelines
+
+This project follows strict architecture guidelines documented in `/docs`. **ALWAYS** refer to and follow these guidelines when making any code changes.
+
+## 📚 Documentation Location
+
+All architecture guidelines are in the `/docs` directory:
+- **Main Guide**: `/docs/README.md`
+- **Frontend**: `/docs/frontend/`
+- **Backend**: `/docs/backend/`
+
+## 🎯 Critical Rules
+
+### Frontend Development
+
+1. **ALWAYS use TanStack Query** for all API calls - See `/docs/frontend/api-client.md`
+2. **ALWAYS use Radix UI components** - Never use native HTML elements for styled components - See `/docs/frontend/components.md`
+3. **Use URL state** for bookmarkable/shareable state - See `/docs/frontend/state-management.md`
+4. **Follow loading/error/empty state patterns** - See `/docs/frontend/patterns.md`
+5. **Reference component examples** - See `/docs/frontend/examples.md`
+
+### Backend Development
+
+1. **Follow module structure** - Feature-based organization - See `/docs/backend/modules.md`
+2. **Keep controllers thin** - Business logic in services - See `/docs/backend/controllers.md`
+3. **Use service layer** - All business logic in services - See `/docs/backend/services.md`
+4. **ALWAYS use DTOs** - Never use raw request bodies - See `/docs/backend/dto-validation.md`
+5. **Validate all inputs** - Use class-validator decorators
+
+## 🔍 Before Making Changes
+
+1. **Read the relevant documentation** in `/docs` for the area you're working on
+2. **Follow the patterns** shown in the examples
+3. **Maintain consistency** with existing code patterns
+4. **Reference the docs** when suggesting or implementing changes
+
+## ⚠️ Common Mistakes to Avoid
+
+### Frontend
+- ❌ Using `div` instead of `Box` or `Flex`
+- ❌ Using `fetch` directly instead of TanStack Query hooks
+- ❌ Using `useState` for bookmarkable state (use URL params)
+- ❌ Missing loading/error states
+
+### Backend
+- ❌ Business logic in controllers
+- ❌ Raw request bodies without DTOs
+- ❌ Missing input validation
+- ❌ Not following module structure
+
+## 📖 When in Doubt
+
+1. Check `/docs/README.md` for navigation
+2. Read the specific guide for your area (frontend/backend)
+3. Look at the examples provided
+4. Follow the patterns consistently
+
+---
+
+**IMPORTANT**: These guidelines are mandatory. Always reference `/docs` before implementing features or making architectural decisions.
+
